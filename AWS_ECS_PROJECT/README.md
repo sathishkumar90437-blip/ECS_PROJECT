@@ -15,12 +15,13 @@ Prerequisite :
 4. And your favourite code editor 
 
 **Commands to Run this project**
-  First you need java 17 and maven to run this project  
+  First you need to install java 17 and maven to run this project  
   then,
-  java -version
-mvn -version
-git --version
-mvn clean package
-java -jar target/*.jar
+ 1. java -version,
+2. mvn -version,
+3. git --version,
+4. chmod +x mvnw,
+5. mvn clean package,
+6. java -jar target/*.jar
 
 --After that you can access this project using port 8080.
