@@ -27,7 +27,14 @@ Prerequisite :
 --After that you can access this project using port 8080.
 
 Here is the four commands to restart the jenkins.
+
 1. sudo systemctl daemon-reload
 2. sudo systemctl reset-failed jenkins
 3. sudo systemctl restart jenkins
 4. sudo systemctl enable jenkins
+5. sudo systemctl status jenkins
+
+To switch between java versions.
+
+1. sudo update-alternatives --config java
+
